@@ -1,1 +1,11 @@
-{"note":"written by the first nightly run"}
+{
+  "checkedAt": "2026-12-08T12:12:37Z",
+  "version": 1544412,
+  "mode": "api",
+  "total": 155,
+  "ok": 153,
+  "replaced": 1,
+  "checking": 0,
+  "unverified": 0,
+  "offline": 1
+}
