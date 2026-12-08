@@ -24,6 +24,10 @@ jobs:
 
       - name: Check every camera
         shell: pwsh
+        env:
+          # YouTube blocks GitHub's computers from reading its web pages (it asks them to sign in), so the check uses YouTube's official
+          # Data API instead. The key is stored in the repository's secrets (Settings > Secrets and variables > Actions > YT_API_KEY).
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
         run: ./refresh-cams.ps1 -Catalog ./live_cams.json -StatusFile ./cams_status.json
 
       # cams_status.json carries the time of the check, so the repository changes every night. That keeps GitHub from
