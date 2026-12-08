@@ -1,0 +1,124 @@
+﻿# How much we trust the account behind a camera:  tier|channel name (exactly as shown in the catalog's "source")
+#   official   the place, the company, the broadcaster or the camera network itself (long-lived, professional)
+#   operator   a dedicated webcam operator or tourism channel with a steady record
+#   community  everything else (re-streams, hobbyists, mixed channels). Replaced only on a perfect title match.
+# A channel not listed here is "community". This is a judgment, edit it freely.
+official|EarthCam
+official|explore.org
+official|Explore Sloth and Macaws: Rainforest Wildlife
+official|Explore Big Surf, Beaches and Sunsets
+official|Explore Panda and Polar Bear Cams
+official|Explore Penguin & Puffin Cams
+official|Explore Manatee, River & Wetland Bird Cams
+official|Explore Live Nature Cams
+official|Africam
+official|Monterey Bay Aquarium
+official|SkylineWebcams
+official|Webcamtaxi
+official|Flightradar24
+official|feratel
+official|Port of Helsinki
+official|宗教法人 浅草寺 公式チャンネル (Sensoji Temple)
+official|ABC7 News Bay Area
+official|Banff Centre
+official|CanmoreAlberta.com
+official|Camview NZ
+official|Kawaguchiko Cable TV
+official|iPanda
+official|Geirangerfjord cruise port
+official|Geirangerfjord cruise port, Hellesylt
+official|Rotterdam Make It Happen Live.
+official|SpareBank 1 Nordmøre
+official|NK-Nett
+official|PARIS TV
+official|ANNnewsCH
+official|Nippon Television News
+official|mbl.is
+official|Levi Ski Resort
+official|Grimentz Live
+official|Fluhalp Zermatt
+official|SGPC, Sri Amritsar
+official|قناة القران الكريم
+official|Shree Kashi Vishwanath Mandir Trust
+official|Royal Resorts
+official|Tierra del Fuego Live
+official|Camping Cap-Blanch
+operator|The Real Samui Webcam
+operator|NamibiaCam
+operator|TorontoLive4k
+operator|Maaxcam Ao Vivo
+operator|KawazuLiveCam
+operator|Weather Italy - WS Cam
+operator|Paesaggi Digitali
+operator|Scenari Digitali
+operator|WEBCAM NEPAL CITIES & TOWNS
+operator|Taipei Travel Live Cam  台北觀光即時影像
+operator|Ha Noi Live Cam
+operator|ODAIBA TOKYO LIVE
+operator|Tokyo Shinjuku Live
+operator|インフォ新宿 channel
+operator|Strandweer.nu
+operator|SHOWME Caribbean
+operator|WebcamsDeMexico Live
+operator|webcamsdemexico
+operator|Jordan BLANCHARD
+operator|SingReef
+operator|RailCam Singapore
+operator|Vancouver Yaletown Live
+operator|Auckland Viaduct View
+operator|WebcamSydney
+operator|Mobotix Webcams Russia | Marathon to 100k
+operator|Istanbul Golden Horn Live
+operator|Han River Live 365
+operator|Marcus Wong
+operator|Bali Weather Live Stream
+operator|Norway Live
+operator|Aurora Reykjavík
+operator|SlowTV
+operator|Muizenberg Wave Watchers
+operator|ConceCam
+operator|SantiagoCam
+operator|Miraflores Lima Peru Webcam
+operator|Panama City Live Cam
+operator|San Jose Costa Rica 4K Live Cam
+operator|Raglan Sportfishing
+operator|Bushtops Safaris
+operator|SBC-TV | Maasai Mara Live Safari
+operator|SBGR LIVE
+operator|LanzaroteWebcam
+operator|AVIAÇÃO TV
+operator|FiBro
+operator|PCTV Mountain Cam
+operator|Arillas Corfu Live
+operator|Key to Cape Town
+operator|Homes in Rio
+operator|Ozolio Live
+operator|San Diego Web Cam
+operator|FujiyamaTV
+operator|桜島ちゃん。(桜島ライブカメラちゃんねる)
+operator|Amazing Taitung 台東就醬玩
+operator|HEALING NOWON LIVE
+operator|RingBoy@介子仔
+operator|See Transylvania
+operator|Café del Mar
+operator|Tour-Tips
+operator|Vanilla
+operator|Buenos Aires Panorama
+operator|Port of Cams
+operator|Wellington Live Stream
+operator|Roma Five Suites
+operator|Paris75Webcam
+operator|Now4Rent
+operator|GiGAeyes Live TV
+operator|ラジカルビデオジョッキー RVJJP
+operator|Αλέξανδρος Τσουράπας
+community|Marco Schirrmeister
+community|NicusNicusNicus
+community|World Live Cams
+community|WEBCAMS ONLINE
+community|Beach Life Cams
+community|Brainrolling Workshop
+community|Luxury Maldives
+community|America Wild Live
+community|BIG JET TV
+community|AirlineVideosLive
