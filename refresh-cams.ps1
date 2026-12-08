@@ -1,4 +1,4 @@
-﻿# Keeps the live camera catalog correct without anyone typing video ids.
+# Keeps the live camera catalog correct without anyone typing video ids.
 #
 # EVERY camera is judged by its OWN video, with three questions: playable? live right now? may be shown inside other apps?
 #   all yes                          -> status "ok"          (failStreak back to 0)
@@ -70,6 +70,9 @@ function Test-VideoPage($videoId) {
     $h = Get-Text "https://www.youtube.com/watch?v=$videoId"
     if (-not $h -or $h -notmatch 'playabilityStatus') { return New-Verdict $false '' $false $false '' '' '' }
     $play = [regex]::Match($h, '"playabilityStatus":\{"status":"(\w+)"').Groups[1].Value
+    # LOGIN_REQUIRED is YouTube's "sign in to prove you are not a robot" wall, shown to data-centre computers such as GitHub's. It says nothing about the
+    # camera, so it counts as UNREADABLE (nothing changes), never as a failed night.
+    if ($play -eq 'LOGIN_REQUIRED') { return New-Verdict $false '' $false $false '' '' '' }
     $live = [regex]::Match($h, '"isLiveNow":(true|false)').Groups[1].Value -eq 'true'
     $emb = [regex]::Match($h, '"playableInEmbed":(true|false)').Groups[1].Value -ne 'false'
     $chan = [regex]::Match($h, '"externalChannelId":"(UC[\w-]{22})"').Groups[1].Value
