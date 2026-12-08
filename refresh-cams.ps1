@@ -60,7 +60,16 @@ function Get-Api($path) {
     try {
         $r = Invoke-WebRequest -Uri ("https://www.googleapis.com/youtube/v3/$path&key=$ApiKey") -UseBasicParsing -TimeoutSec 40
         return [Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()) | ConvertFrom-Json
-    } catch { return $null }
+    } catch {
+        # Say WHY Google refused (once). Google's message never contains the key.
+        if (-not $script:apiErrorShown) {
+            $script:apiErrorShown = $true
+            $why = $_.Exception.Message
+            try { $body = (New-Object IO.StreamReader($_.Exception.Response.GetResponseStream())).ReadToEnd() | ConvertFrom-Json; $why = "$($body.error.code) $($body.error.status): $($body.error.message)  [reason: $($body.error.errors[0].reason)]" } catch { }
+            Write-Host "YOUTUBE API REFUSED THE REQUEST -> $why"
+        }
+        return $null
+    }
 }
 function New-Verdict($read, $play, $live, $embeddable, $channel, $author, $title) {
     $why = if (-not $read) { 'page unreadable' } elseif ($play -ne 'OK') { "playability $play" } elseif (-not $live) { 'not live now' } elseif (-not $embeddable) { 'embedding blocked' } else { 'live' }
