@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-17T03:49:36Z",
-  "version": 1556869,
+  "checkedAt": "2026-12-18T03:54:25Z",
+  "version": 1558314,
   "mode": "api",
   "total": 155,
-  "ok": 133,
-  "replaced": 7,
-  "checking": 5,
+  "ok": 134,
+  "replaced": 8,
+  "checking": 2,
   "unverified": 0,
-  "offline": 10
+  "offline": 11
 }
