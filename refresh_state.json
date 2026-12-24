@@ -1,13 +1,19 @@
 {
   "day": "day 2026-12-24",
-  "searches": 15,
+  "searches": 30,
   "suspiciousRuns": 0,
   "placeSearched": {
+    "buenos-aires-obelisco": "2026-12-24T12:57:17Z",
     "venice-live": "2026-12-24T12:57:17Z",
     "reykjavik-perlan": "2026-12-24T12:57:17Z",
-    "buenos-aires-obelisco": "2026-12-24T12:57:17Z",
+    "kathmandu": "2026-12-24T16:59:52Z",
+    "frankfurt-airport": "2026-12-24T16:59:52Z",
+    "porto-ribeira": "2026-12-24T12:57:17Z",
     "heathrow": "2026-12-24T12:57:17Z",
-    "porto-ribeira": "2026-12-24T12:57:17Z"
+    "vesuvius": "2026-12-24T16:59:52Z",
+    "hong-kong-roads": "2026-12-24T16:59:52Z"
   },
-  "okRuns": {}
+  "okRuns": {
+    "frankfurt-airport": 0
+  }
 }
