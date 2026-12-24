@@ -17,7 +17,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Times Square North 4K"
     },
     {
       "id": "brooklyn-bridge",
@@ -35,7 +36,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Brooklyn Bridge Cam"
     },
     {
       "id": "statue-of-liberty",
@@ -53,7 +55,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Statue of Liberty"
     },
     {
       "id": "chicago-skydeck",
@@ -71,7 +74,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Chicago Skydeck Cam (Chicago, IL)"
     },
     {
       "id": "washington-monument",
@@ -89,7 +93,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Washington Monument (Washington, D.C.)"
     },
     {
       "id": "new-orleans-street",
@@ -107,7 +112,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live: New Orleans Street View"
     },
     {
       "id": "toronto-skyline",
@@ -125,7 +131,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Toronto 4K LIVE Cam 🇨🇦 Autumn in the City • Skyline & Lake Ontario | Lofi and Soft Jazz BGM 24/7 🍁"
     },
     {
       "id": "mexico-zocalo",
@@ -144,7 +151,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "gj6lXqFzzbQ"
+      "previousVideoId": "gj6lXqFzzbQ",
+      "anchorTitle": "En vivo Zócalo de la Ciudad de México"
     },
     {
       "id": "buenos-aires-obelisco",
@@ -163,7 +171,8 @@
       "lastOkAt": "2026-12-13T04:59:12Z",
       "trust": "operator",
       "failStreak": 6,
-      "previousVideoId": "yJUkpUO16TU"
+      "previousVideoId": "yJUkpUO16TU",
+      "anchorTitle": "Buenos Aires En directo/ Obelisco"
     },
     {
       "id": "western-wall",
@@ -181,7 +190,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live: Western Wall  (Jerusalem, Israel)"
     },
     {
       "id": "abbey-road",
@@ -199,7 +209,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Abbey Road Crossing (London, England)"
     },
     {
       "id": "tower-bridge",
@@ -217,7 +228,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Tower Bridge Live Webcam, London | View from The Harpy Houseboat"
     },
     {
       "id": "dublin",
@@ -235,7 +247,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live: Dublin, Ireland"
     },
     {
       "id": "paris-eiffel",
@@ -253,7 +266,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Webcam - Vue de Paris avec la Tour Eiffel et la Tour Montparnasse"
     },
     {
       "id": "sacre-coeur",
@@ -272,7 +286,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
       "failStreak": 0,
-      "previousVideoId": "-xzg3wujOVM"
+      "previousVideoId": "-xzg3wujOVM",
+      "anchorTitle": "Sacré-Cœur de Montmartre - Live Webcam 24/7 | PARIS TV"
     },
     {
       "id": "venice-live",
@@ -290,7 +305,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-14T04:58:51Z",
       "trust": "official",
-      "failStreak": 5
+      "failStreak": 5,
+      "anchorTitle": "🔴 VENICE LIVE 24/7 With Piano Music | SkylineWebcams"
     },
     {
       "id": "barcelona-skyline",
@@ -309,7 +325,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
       "failStreak": 0,
-      "previousVideoId": "yGoh-LUXFB4"
+      "previousVideoId": "yGoh-LUXFB4",
+      "anchorTitle": "​Barcelona Directo 24/7 Live Cam  🔴 Webcam Baix Guinardó Skyline ( España Spain) Vistas ​ View"
     },
     {
       "id": "amsterdam-dam",
@@ -327,7 +344,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Now4Rent.NL | Amsterdam De Dam | Pan Tilt Zoom Camera | Ultra HD (4K)"
     },
     {
       "id": "istanbul-golden-horn",
@@ -346,7 +364,8 @@
       "lastOkAt": "2026-12-18T03:54:25Z",
       "trust": "operator",
       "failStreak": 1,
-      "previousVideoId": "Gq6Xs896KOE"
+      "previousVideoId": "Gq6Xs896KOE",
+      "anchorTitle": "Istanbul:Galata & Kız Kulesi Live Stream Istanbul #Bosphorus #Istanbul #boğaz #live #kizkulesi"
     },
     {
       "id": "porto-ribeira",
@@ -365,7 +384,8 @@
       "lastOkAt": "2026-12-16T03:51:42Z",
       "trust": "official",
       "failStreak": 3,
-      "previousVideoId": "uHO6kd7pl8U"
+      "previousVideoId": "uHO6kd7pl8U",
+      "anchorTitle": "LIVE Porto Webcam Ribeira and Vila Nova de Gaia – Oporto, Portugal"
     },
     {
       "id": "funchal-city",
@@ -383,7 +403,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 LIVE: Funchal City Webcam from São Roque, Madeira Island | @WebcamTaxi"
     },
     {
       "id": "shibuya-crossing",
@@ -401,7 +422,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【ライブ】渋谷スクランブル交差点 / Shibuya Scramble Crossing Live Camera【LIVE】ANN/テレ朝"
     },
     {
       "id": "bangkok-sukhumvit",
@@ -419,7 +441,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 El Gaucho | Soi 11 | Sukhumvit Road | Bangkok | Thailand | Live Street Webcam | 2160p 4K"
     },
     {
       "id": "hong-kong-harbour",
@@ -437,7 +460,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-09T04:41:49Z",
       "trust": "operator",
-      "failStreak": 10
+      "failStreak": 10,
+      "anchorTitle": "【香港直播】實時東九龍維港 hk live camera , hong kong live stream, Country & Folk bgm, 輕鬆音樂"
     },
     {
       "id": "seoul-han-river",
@@ -455,7 +479,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Seoul 4K LIVE | Han River | 서울 한강 라이브 | ソウル漢江ライブ | 首尔汉江直播"
     },
     {
       "id": "sydney-harbour",
@@ -473,7 +498,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "WebcamSydney 1 Live Stream of Harbour 24/7 (~4K)"
     },
     {
       "id": "auckland-viaduct",
@@ -491,7 +517,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Auckland Live Camera · Viaduct Harbour & Harbour Bridge, New Zealand · 4K 24/7 🔴"
     },
     {
       "id": "copacabana",
@@ -509,7 +536,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Webcam Rio de Janeiro Copacabana Posto 6"
     },
     {
       "id": "waikiki",
@@ -527,7 +555,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Waikiki Beach LIVE Cam | Waikiki Beach Marriott Resort & Spa, Hawaii"
     },
     {
       "id": "seaside-heights",
@@ -545,7 +574,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Seaside Heights, NJ - North View"
     },
     {
       "id": "wildwood",
@@ -563,7 +593,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)"
     },
     {
       "id": "oceanside",
@@ -581,7 +612,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam"
     },
     {
       "id": "cayman",
@@ -599,7 +631,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Cayman Islands"
     },
     {
       "id": "tamariu",
@@ -617,7 +650,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Tamariu, Spain"
     },
     {
       "id": "mallorca",
@@ -635,7 +669,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Mallorca, Spain"
     },
     {
       "id": "corfu-arillas",
@@ -653,7 +688,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Arillas Corfu LIVE Webcam Corfu Greece"
     },
     {
       "id": "koh-samui-lamai",
@@ -671,7 +707,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Crystal Bay Beach Resort | Lamai | Koh Samui | Thailand | Live Beach Webcam | 2160p 4K"
     },
     {
       "id": "maldives-velaa",
@@ -689,7 +726,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Ocean Ambience LIVE 24/7 🏝 Tropical Beach & Ocean Waves Sounds. VELAA Maldives"
     },
     {
       "id": "mambo-beach",
@@ -707,7 +745,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🌴 Mambo Beach | Curaçao | LIVE Cam"
     },
     {
       "id": "great-bay",
@@ -725,7 +764,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🚢 St Maarten LIVE Cam | Philipsburg Great Bay Beach & Cruise Port"
     },
     {
       "id": "table-mountain",
@@ -743,7 +783,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Table Mountain Cape Town webcam Live Stream, Milnerton"
     },
     {
       "id": "mt-fuji-kawaguchiko",
@@ -761,7 +802,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【LIVE】河口湖大石公園からの「富士山ライブカメラ」 "
     },
     {
       "id": "mt-fuji-oshino",
@@ -779,7 +821,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "世界遺産富士山ライブカメラ(忍野八海から)[4K] - [4K]Mount Fuji webcams (Oshino Hakkai) from Japan. 【world heritage】"
     },
     {
       "id": "swiss-alps",
@@ -797,7 +840,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Schweiz Panorama – 24/7 LIVE Stream Webcams Swiss Alps"
     },
     {
       "id": "grimentz",
@@ -815,7 +859,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Grimentz Live Cam (HD)"
     },
     {
       "id": "tre-cime",
@@ -833,7 +878,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Tre Cime di Lavaredo | 3 Zinnen Dolomites"
     },
     {
       "id": "canmore",
@@ -851,7 +897,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Main Street Livecam, Canmore, Alberta"
     },
     {
       "id": "banff-spray-valley",
@@ -869,7 +916,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Banff Centre Spray Valley"
     },
     {
       "id": "tromso",
@@ -887,7 +935,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Tromsø Alpinpark LIVE"
     },
     {
       "id": "heathrow",
@@ -905,7 +954,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-13T04:59:12Z",
       "trust": "community",
-      "failStreak": 3
+      "failStreak": 3,
+      "anchorTitle": "Heathrow Airport LIVE 24/7"
     },
     {
       "id": "maho-beach",
@@ -923,7 +973,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Iconic SXM Airport LIVE 24/7 • Sint Maarten Maho Beach"
     },
     {
       "id": "lax",
@@ -941,7 +992,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴LIVE 24/7 LAX Airport Action Runways 25L & 25R | LIVE Plane Spotting with ATC!"
     },
     {
       "id": "haneda",
@@ -959,7 +1011,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【Live】Tokyo International Airport ,Haneda Plane Spotting (NipponTV News24)  IATA: HND, ICAO: RJTT"
     },
     {
       "id": "midway",
@@ -977,7 +1030,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Midway Airport (Chicago, IL)"
     },
     {
       "id": "las-vegas-airport",
@@ -995,7 +1049,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LAS Vegas Airport LIVE 24/7 with views of 26R & 26L"
     },
     {
       "id": "times-square-crossroads",
@@ -1013,7 +1068,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Times Square Crossroads (New York City, NY)"
     },
     {
       "id": "shinjuku-ogado",
@@ -1031,7 +1087,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【LIVE】2024 Tokyo Shinjuku 新宿 大ガード交差点 Live Ch"
     },
     {
       "id": "toronto-railcam",
@@ -1049,7 +1106,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Live Toronto Railcam • GO Train, VIA Rail & Amtrak Tracker | Gardiner Expressway Traffic Hub (4K)"
     },
     {
       "id": "niagara-falls",
@@ -1067,7 +1125,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Niagara Falls"
     },
     {
       "id": "okaukuejo",
@@ -1085,7 +1144,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Namibia: Live stream at the Okaukuejo waterhole in Etosha National Park, Namibia"
     },
     {
       "id": "namib-desert",
@@ -1103,7 +1163,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Namibia: Live stream in the Namib Desert"
     },
     {
       "id": "ol-donyo",
@@ -1121,7 +1182,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "ol Donyo Lodge | Wildlife Live Stream – Kenya"
     },
     {
       "id": "tembe-elephants",
@@ -1139,7 +1201,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Elephant Cam: Tembe Elephant Park - South Africa - Africam | explore.org"
     },
     {
       "id": "olifants-river",
@@ -1157,7 +1220,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Olifants River | Wildlife Live Stream – Greater Kruger National Park"
     },
     {
       "id": "rosies-pan",
@@ -1175,7 +1239,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Rosie's Pan | Wildlife Live Stream – Greater Kruger National Park"
     },
     {
       "id": "philippine-eagle",
@@ -1193,7 +1258,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Philippine Eagle - Wild Nest | Explore.org"
     },
     {
       "id": "manatees",
@@ -1211,7 +1277,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Underwater Manatee Cam At Homosassa Springs | Fall in love with the beloved sea cows! | explore.org"
     },
     {
       "id": "decorah-eagles",
@@ -1229,7 +1296,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Decorah Eagles - North Nest - 4k powered by EXPLORE.org"
     },
     {
       "id": "wolf-center",
@@ -1247,7 +1315,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "International Wolf Center North Camera powered by EXPLORE.org"
     },
     {
       "id": "giraffes",
@@ -1265,7 +1334,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC"
     },
     {
       "id": "monterey-jellies",
@@ -1283,7 +1353,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Jelly Cam | Monterey Bay Aquarium"
     },
     {
       "id": "aurora-reykjavik",
@@ -1301,7 +1372,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Aurora from Reykjavík Iceland"
     },
     {
       "id": "kathmandu",
@@ -1320,7 +1392,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "2Dd2628-lBY"
+      "previousVideoId": "2Dd2628-lBY",
+      "anchorTitle": "KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL"
     },
     {
       "id": "hanoi-red-river",
@@ -1339,7 +1412,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "6iBX9TvD1Gs"
+      "previousVideoId": "6iBX9TvD1Gs",
+      "anchorTitle": "Hanoi Live Camera 24/7 - Vinh Tuy Bridge & Red River | Trực Tiếp Hà Nội 2K • Nhạc Thư Giãn"
     },
     {
       "id": "taipei-101",
@@ -1357,7 +1431,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【Taipei Live Cam】碧山巖 - 4K即時影像 | Bishan Temple | 碧山巌開漳聖王廟 | TAIPEI 101"
     },
     {
       "id": "tokyo-odaiba",
@@ -1375,7 +1450,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Tokyo Odaiba Live Camera お台場ライブカメラ｜レインボーブリッジと東京の景色 勉強・作業用Lofi BGM"
     },
     {
       "id": "sensoji-main-hall",
@@ -1393,7 +1469,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "浅草寺の境内（本堂側）Precincts of Sensoji Temple (to Main Hall)"
     },
     {
       "id": "osaka-dotonbori",
@@ -1412,7 +1489,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "7ls-RzfPWKU"
+      "previousVideoId": "7ls-RzfPWKU",
+      "anchorTitle": "【LIVE】大阪 道頓堀 ライブカメラ　Osaka Dotonbori Japan 🇯🇵 | 24/7 Live Camera"
     },
     {
       "id": "shanghai-bund",
@@ -1430,7 +1508,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴【上海即時影像】東方明珠 24小時高清直播｜黃浦江與外白渡橋全景｜Shanghai Live Stream"
     },
     {
       "id": "seoul-station",
@@ -1448,7 +1527,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "서울실시간 서울역광장 Live Cam I "
     },
     {
       "id": "st-petersburg-palace-bridge",
@@ -1466,7 +1546,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Ex 4K video LIVE CAMERA Saint Petersburg, Russia. Palace Bridge Дворцовый мост, навигация на Неве"
     },
     {
       "id": "rome-piazza-venezia",
@@ -1485,7 +1566,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "wwkVJ-jL3CI"
+      "previousVideoId": "wwkVJ-jL3CI",
+      "anchorTitle": "Roma Five Suites - Piazza Venezia - Live Webcam from Rome"
     },
     {
       "id": "athens-window",
@@ -1503,7 +1585,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🟢Live Παράθυρο στην Αθήνα / Window in Athens | 4K-UHD"
     },
     {
       "id": "helsinki-south-harbour",
@@ -1521,7 +1604,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Port of Helsinki - South Harbour Live (Live Camera Axis Q6155-E)"
     },
     {
       "id": "reykjavik-perlan",
@@ -1539,7 +1623,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-11T04:49:08Z",
       "trust": "official",
-      "failStreak": 8
+      "failStreak": 8,
+      "anchorTitle": "Views from Perlan in Reykjavík, Iceland"
     },
     {
       "id": "rotterdam-erasmus",
@@ -1557,7 +1642,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Stream - Erasmusbrug, Rotterdam - KPN Led Wall"
     },
     {
       "id": "santiago-skyline",
@@ -1575,7 +1661,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-18T03:54:25Z",
       "trust": "operator",
-      "failStreak": 1
+      "failStreak": 1,
+      "anchorTitle": "SantiagoCam — En Vivo Santiago / temblores Chile / cámara Santiago vivo / Quake cam monitor sismico"
     },
     {
       "id": "lima-miraflores",
@@ -1593,7 +1680,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-15T04:47:04Z",
       "trust": "operator",
-      "failStreak": 4
+      "failStreak": 4,
+      "anchorTitle": "Miraflores Lima Peru Webcam Live Stream"
     },
     {
       "id": "vancouver-false-creek",
@@ -1611,7 +1699,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Vancouver Live Cam | False Creek, Skyline & Construction | Featured Views | 24/7"
     },
     {
       "id": "cape-town-signal-hill",
@@ -1629,7 +1718,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Vanilla live stream Signal Hill and Cape Town CBD"
     },
     {
       "id": "brasov",
@@ -1647,7 +1737,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Brasov City | Ceasu Rau - See Transylvania - 🔴 Live Webcam"
     },
     {
       "id": "kristiansund",
@@ -1665,7 +1756,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Webkamera Kristiansund - Kongens Plass"
     },
     {
       "id": "bodo",
@@ -1683,7 +1775,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Camera, Linken Bodø City, North Norway"
     },
     {
       "id": "kawazu",
@@ -1701,7 +1794,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "河津町ライブカメラ"
     },
     {
       "id": "seoul-expressway",
@@ -1719,7 +1813,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "[실시간 라이브] 동부간선도로 한내교 (LiveCam_Healing_Nowon_Seoul_Korea LIVE CAM NowonStation)"
     },
     {
       "id": "sf-bay-bridge",
@@ -1737,7 +1832,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "San Francisco-Oakland Bay Bridge Live Camera | 24/7 Stream"
     },
     {
       "id": "hong-kong-roads",
@@ -1755,7 +1851,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【LIVE直播】香港 Hong Kong｜東涌｜港珠澳口岸 ｜ 機場 Airport｜ 亞洲博覽館 ｜屯門 - 屯赤隧道｜青嶼幹線｜港珠澳 - 交通、天氣及即時新聞｜ 空港"
     },
     {
       "id": "prague-main-station",
@@ -1773,7 +1870,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 4K LIVE: Trainspotting on Prague Main Station | 24/7 LIVE"
     },
     {
       "id": "duoliang-station",
@@ -1791,7 +1889,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【4K】台東多良車站即時影像 Taitung Duoliang Station Live Camera"
     },
     {
       "id": "nazare",
@@ -1809,7 +1908,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Nazaré Big Waves Camera powered by Explore.org"
     },
     {
       "id": "albufeira",
@@ -1827,7 +1927,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Webcam Playas de Albufeira 🏖️ Hotel Sol e Mar ☀️ Albufeira ☀️ Algarve ☀️ Portugal 🌎 🅻🅸🆅🅴"
     },
     {
       "id": "cafe-del-mar-ibiza",
@@ -1845,7 +1946,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Cafe del Mar Ibiza Live 4K Webcam & Chillout Radio 24/7"
     },
     {
       "id": "scheveningen",
@@ -1863,7 +1965,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Scheveningen Boulevard en Beach Camera"
     },
     {
       "id": "sunny-isles",
@@ -1881,7 +1984,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "community",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Sunny Isles Beach - Miami, FL - Live Cam"
     },
     {
       "id": "santa-monica",
@@ -1899,7 +2003,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Santa Monica Beach & Pier Cam: California | explore.org"
     },
     {
       "id": "cancun-royal",
@@ -1917,7 +2022,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "The Royal Cancun Live Webcam"
     },
     {
       "id": "bali-jimbaran",
@@ -1935,7 +2041,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Bali Weather Live Webcam | Wide 4K Panorama from Bukit Jimbaran"
     },
     {
       "id": "st-barth-grand-fond",
@@ -1953,7 +2060,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Webcam Grand Fond - St Barth"
     },
     {
       "id": "zandvoort",
@@ -1971,7 +2079,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Zandvoort Boulevard and Beach Camera"
     },
     {
       "id": "playa-albir",
@@ -1989,7 +2098,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Webcam Playa del Albir"
     },
     {
       "id": "fluhalp-zermatt",
@@ -2007,7 +2117,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Fluhalp Zermatt Live Stream"
     },
     {
       "id": "berner-oberland",
@@ -2025,7 +2136,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Berner Oberland Live: Eiger, Mönch, Jungfrau & Thunersee – Webcam Chalet Hinkelstein Beatenberg"
     },
     {
       "id": "kilauea",
@@ -2043,7 +2155,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Kilauea Volcano Live Cam 24/7 🌋 Halemaʻumaʻu, Hawaii | 6 USGS Summit Cameras"
     },
     {
       "id": "etna-sud",
@@ -2061,7 +2174,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "🔴 Etna sud live webcam - Panoramica Piazzale Rifugio Sapienza"
     },
     {
       "id": "vesuvius",
@@ -2079,7 +2193,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-08T10:31:04Z",
       "trust": "operator",
-      "failStreak": 3
+      "failStreak": 3,
+      "anchorTitle": "Webcam Live Vulcano Vesuvio (NA)"
     },
     {
       "id": "popocatepetl",
@@ -2097,7 +2212,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Volcán Popocatépetl En Vivo | Vista Altzomoni, Estado de México"
     },
     {
       "id": "sakurajima",
@@ -2115,7 +2231,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【絶景】桜島ライブカメラ（噴火・空雲・朝焼け・月星）Sakurajima Volcano Live Camera"
     },
     {
       "id": "teide",
@@ -2133,7 +2250,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "​🌋 24/7 Teide Volcano Live Monitoring | Tenerife 2026"
     },
     {
       "id": "mount-rainier",
@@ -2152,7 +2270,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "WKc8H72oVS4"
+      "previousVideoId": "WKc8H72oVS4",
+      "anchorTitle": "Pierce County Live Cam | Mount Rainier, Tacoma Skyline & Thea Foss Waterway in 1080p HD"
     },
     {
       "id": "levi",
@@ -2170,7 +2289,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "South Point Levi | Levi Ski Resort | Finland"
     },
     {
       "id": "lisbon-airport",
@@ -2189,7 +2309,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "BdfqlAr_Kms"
+      "previousVideoId": "BdfqlAr_Kms",
+      "anchorTitle": "🔴 LIVE 24/7 Lisbon Airport Live Cam 08.12.2026 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo"
     },
     {
       "id": "guarulhos",
@@ -2208,7 +2329,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "fp2lkgDW-VA"
+      "previousVideoId": "fp2lkgDW-VA",
+      "anchorTitle": "SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport"
     },
     {
       "id": "frankfurt-airport",
@@ -2226,7 +2348,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-16T03:51:42Z",
       "trust": "community",
-      "failStreak": 3
+      "failStreak": 3,
+      "anchorTitle": "Frankfurt am Main | Live 24x7 | Live Camera | Frankfurt"
     },
     {
       "id": "tenerife-airport",
@@ -2244,7 +2367,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE 🔴 WEBCAM from TENERIFE AIRPORT - (Canary Islands, Spain)"
     },
     {
       "id": "old-faithful",
@@ -2263,7 +2387,8 @@
       "lastOkAt": "2026-12-15T04:47:04Z",
       "trust": "community",
       "failStreak": 4,
-      "previousVideoId": "MpisI-ydLkU"
+      "previousVideoId": "MpisI-ydLkU",
+      "anchorTitle": "🔴 Yellowstone National Park LIVE 24/7 | Old Faithful Geyser Winter Cam & Relaxing Nature"
     },
     {
       "id": "naknek-river",
@@ -2281,7 +2406,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Naknek River Cam - Katmai National Park | explore.org"
     },
     {
       "id": "monterey-coral-reef",
@@ -2299,7 +2425,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Coral Reef Cam | Monterey Bay Aquarium"
     },
     {
       "id": "monterey-open-sea",
@@ -2317,7 +2444,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live Open Sea Cam | Monterey Bay Aquarium"
     },
     {
       "id": "tropical-reef",
@@ -2335,7 +2463,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Tropical Reef Camera powered by EXPLORE.org"
     },
     {
       "id": "african-penguins",
@@ -2353,7 +2482,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Africam Penguin Nest - Stony Point Nature Reserve, South Africa | explore.org"
     },
     {
       "id": "gengda-panda",
@@ -2371,7 +2501,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Giant Panda Cam - Gengda Valley | explore.org"
     },
     {
       "id": "chengdu-panda",
@@ -2389,7 +2520,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Panda 24/7 HD Live At Chengdu Panda Base"
     },
     {
       "id": "geiranger",
@@ -2407,7 +2539,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Geirangerfjord cruise port, Geiranger"
     },
     {
       "id": "hellesylt",
@@ -2425,7 +2558,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Geirangerfjord cruise port, Hellesylt"
     },
     {
       "id": "wellington-waterfront",
@@ -2444,7 +2578,8 @@
       "lastOkAt": "2026-12-09T04:41:49Z",
       "trust": "operator",
       "failStreak": 10,
-      "previousVideoId": "x9PtsbBnrtg"
+      "previousVideoId": "x9PtsbBnrtg",
+      "anchorTitle": "LIVE | Wellington Waterfront 🇳🇿 | Live Habour & City Views"
     },
     {
       "id": "wellington-airport",
@@ -2462,7 +2597,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Camview: Wellington Airport Webcam Live Stream (Primary 4K)"
     },
     {
       "id": "raglan-bar",
@@ -2480,7 +2616,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Raglan Bar camera"
     },
     {
       "id": "muizenberg",
@@ -2498,7 +2635,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Muizenberg Wave Watchers: Surf Webcam"
     },
     {
       "id": "panama-city",
@@ -2517,7 +2655,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
       "failStreak": 0,
-      "previousVideoId": "QMHicRi-PRc"
+      "previousVideoId": "QMHicRi-PRc",
+      "anchorTitle": "🔴 Panamá EN VIVO 24/7 · Panama City Live 24/7"
     },
     {
       "id": "san-jose-costa-rica",
@@ -2535,7 +2674,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "San Jose Costa Rica 4K Live Cam"
     },
     {
       "id": "costa-rica-macaw-nest",
@@ -2553,7 +2693,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Great Green Macaw Nest Cam: Costa Rica - Macaw Recovery Network | explore.org"
     },
     {
       "id": "costa-rica-scarlet-macaws",
@@ -2571,7 +2712,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Wild Scarlet Macaws: Lower Feeder Cam - Costa Rica | explore.org"
     },
     {
       "id": "florianopolis-campeche",
@@ -2589,7 +2731,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Câmera ao vivo Florianópolis - Campeche - Graffi Hostel & Bar"
     },
     {
       "id": "florianopolis-lagoinha",
@@ -2607,7 +2750,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Praia da Lagoinha do Norte- Florianópolis - Restaurante Canto da Lagoinha / Cachoeira do bom jesus."
     },
     {
       "id": "concepcion",
@@ -2625,7 +2769,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "CONCECAM - Concepción Centro, Chile - Cámara Ultra HD en vivo y en directo, live cam"
     },
     {
       "id": "ushuaia",
@@ -2643,7 +2788,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Cámaras Ushuaia"
     },
     {
       "id": "maasai-mara-cameras",
@@ -2662,7 +2808,8 @@
       "lastOkAt": "2026-12-17T03:49:36Z",
       "trust": "operator",
       "failStreak": 2,
-      "previousVideoId": "Na7As4E3igk"
+      "previousVideoId": "Na7As4E3igk",
+      "anchorTitle": "🔴 LIVE African Safari | 6 Maasai Mara Wildlife Cameras | Kenya 24/7"
     },
     {
       "id": "maasai-mara-bushtops",
@@ -2680,7 +2827,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE Safari Webcam | Maasai Mara, Kenya | African Wildlife at Mara Bushtops"
     },
     {
       "id": "meno-a-kwena",
@@ -2698,7 +2846,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "LIVE: Zebra Migration at Meno a Kwena | Botswana Wildlife Safari Cam"
     },
     {
       "id": "singapore-downtown",
@@ -2716,7 +2865,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【LIVE CAMERA】Downtown Singapore　シンガポール　ライブカメラ"
     },
     {
       "id": "singapore-railcam",
@@ -2734,7 +2884,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "Live: RailCam Singapore (SMRT)"
     },
     {
       "id": "shinjuku-seibu",
@@ -2752,7 +2903,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "operator",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "【 LIVE 】東京都 新宿 24時間 ライブカメラ / 西武新宿駅 pepe前広場 交差点 （YUNIKA VISION前） Tokyo Shinjuku Live camera"
     },
     {
       "id": "makkah",
@@ -2770,7 +2922,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
-      "failStreak": 0
+      "failStreak": 0,
+      "anchorTitle": "بث مباشر || قناة القرآن الكريم Makkah Live"
     },
     {
       "id": "golden-temple",
@@ -2789,7 +2942,8 @@
       "lastOkAt": "2026-12-19T03:48:56Z",
       "trust": "official",
       "failStreak": 0,
-      "previousVideoId": "gBjlwYw3rxk"
+      "previousVideoId": "gBjlwYw3rxk",
+      "anchorTitle": "Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar"
     },
     {
       "id": "varanasi-kashi",
@@ -2807,7 +2961,8 @@
       "checkedAt": "2026-12-19T03:48:56Z",
       "lastOkAt": "2026-12-09T04:41:49Z",
       "trust": "official",
-      "failStreak": 10
+      "failStreak": 10,
+      "anchorTitle": "लाइव दर्शन |  श्री काशी विश्वनाथ धाम"
     }
   ]
 }

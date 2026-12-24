@@ -1,41 +1,110 @@
-# The nightly camera refresh, run for free by GitHub. Put this file in your data repository at   .github/workflows/refresh-cams.yml
-# together with   refresh-cams.ps1   and   live_cams.json   (all three at the top level of the repository, except this file's folder).
+# The camera refresh, run for free by GitHub. See refresh-cams.ps1 for what it does.
 #
-# Every night it checks each camera on YouTube, fixes restarted streams, marks dead ones offline, and saves live_cams.json again.
-# The phones download that file (see CamCatalog.CatalogUrl), so a dead camera is fixed without releasing a new app.
-# No passwords or keys are needed: the data is public and GitHub signs the commit itself.
-# You can also run it by hand: repository page -> Actions -> "Refresh live cameras" -> Run workflow.
+# It runs every four hours, because several channels restart their stream (and get a new video id) every day: a camera fixed at night
+# was dead again by noon. The phones download live_cams.json, so a fix needs no new app.
+# Run it by hand: repository page -> Actions -> "Refresh live cameras" -> Run workflow.
+#
+# WHEN SOMETHING IS WRONG it opens an issue called "Live cameras need attention" in this repository (GitHub mails it to whoever watches the
+# repository) and closes it again when all is well. When nothing could be saved, the run is also marked as failed.
 name: Refresh live cameras
 
 on:
   schedule:
-    - cron: '17 3 * * *'   # every night at 03:17 (UTC)
+    - cron: '17 */4 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write
+
+# Never two at the same time: they would overwrite each other's result.
+concurrency:
+  group: refresh-cams
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
+      # The tests use an invented YouTube. A failing test is reported in the issue but does not stop the refresh.
+      - name: Test the script
+        id: tests
+        continue-on-error: true
+        shell: pwsh
+        run: ./test-refresh-cams.ps1
+
       - name: Check every camera
+        id: refresh
+        continue-on-error: true
         shell: pwsh
         env:
-          # YouTube blocks GitHub's computers from reading its web pages (it asks them to sign in), so the check uses YouTube's official
-          # Data API instead. The key is stored in the repository's secrets (Settings > Secrets and variables > Actions > YT_API_KEY).
+          # YouTube's official Data API. The key is in Settings > Secrets and variables > Actions > YT_API_KEY.
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-        run: ./refresh-cams.ps1 -Catalog ./live_cams.json -StatusFile ./cams_status.json
+        run: |
+          if (-not $env:YT_API_KEY) { Write-Host 'The secret YT_API_KEY is missing.'; exit 1 }
+          ./refresh-cams.ps1
 
-      # cams_status.json carries the time of the check, so the repository changes every night. That keeps GitHub from
-      # pausing the schedule after 60 quiet days.
+      # The script only replaces live_cams.json after checking it, so whatever is there now is safe to publish.
       - name: Save the result
+        id: save
+        if: always()
         run: |
           git config user.name "cam-refresh-bot"
           git config user.email "cam-refresh-bot@users.noreply.github.com"
-          git add live_cams.json cams_status.json
-          git commit -m "Nightly camera refresh" || echo "nothing to save"
-          git push
+          for f in live_cams.json cams_status.json backup_pool.json refresh_state.json; do
+            if [ -f "$f" ]; then
+              if jq -e . "$f" > /dev/null; then git add "$f"; else echo "$f is damaged, not saved"; git checkout -- "$f" || true; fi
+            fi
+          done
+          git diff --cached --quiet && { echo "nothing to save"; exit 0; }
+          git commit -m "Camera refresh"
+          for try in 1 2 3; do
+            git push && exit 0
+            sleep 5
+            git pull --rebase
+          done
+          exit 1
+
+      - name: Tell the owner
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TESTS: ${{ steps.tests.outcome }}
+          REFRESH: ${{ steps.refresh.outcome }}
+          SAVE: ${{ steps.save.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Live cameras need attention"
+          codes=""; text=""
+          if [ "$REFRESH" != "success" ]; then codes="$codes refresh-failed"; text="$text"$'\n'"- The camera check itself failed. The phones keep the last good list."; fi
+          if [ "$SAVE" != "success" ]; then codes="$codes save-failed"; text="$text"$'\n'"- The new list could not be saved to GitHub."; fi
+          if [ "$TESTS" != "success" ]; then codes="$codes tests-failed"; text="$text"$'\n'"- The self-test of the script failed."; fi
+          # Alerts of an older run must not be repeated as if they were new.
+          if [ "$REFRESH" = "success" ]; then
+            codes="$codes $(jq -r '[.alerts[]?.code] | sort | join(" ")' cams_status.json)"
+            text="$text"$'\n'"$(jq -r '.alerts[]? | "- " + .text' cams_status.json)"
+          fi
+          codes=$(echo $codes)
+          { echo "### Cameras"; jq -r '"shown \(.shown // "?") of \(.total // "?"), ok \(.ok), replaced \(.replaced), checking \(.checking), unverified \(.unverified), offline \(.offline), stand-ins \(.standIns // 0)"' cams_status.json; echo; echo "$text"; } >> "$GITHUB_STEP_SUMMARY" || true
+
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number,title --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          if [ -z "$codes" ]; then
+            if [ -n "$number" ]; then gh issue close "$number" --comment "All well again: $RUN_URL"; fi
+          else
+            printf '%s\n\nLast run: %s\n\n<!-- codes: %s -->\n' "$text" "$RUN_URL" "$codes" > /tmp/body.md
+            if [ -z "$number" ]; then
+              gh issue create --title "$title" --body-file /tmp/body.md
+            else
+              # A new mail only when the kind of problem changed, not every four hours.
+              if ! gh issue view "$number" --json body --jq .body | grep -qF "<!-- codes: $codes -->"; then gh issue comment "$number" --body-file /tmp/body.md; fi
+              gh issue edit "$number" --body-file /tmp/body.md
+            fi
+          fi
+
+      - name: Mark the run as failed when nothing was saved
+        if: always() && (steps.refresh.outcome != 'success' || steps.save.outcome != 'success')
+        run: exit 1
