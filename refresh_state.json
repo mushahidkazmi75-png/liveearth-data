@@ -1,19 +1,19 @@
 {
-  "day": "day 2026-12-24",
-  "searches": 75,
+  "day": "day 2026-12-25",
+  "searches": 15,
   "suspiciousRuns": 0,
   "placeSearched": {
-    "monterey-coral-reef": "2026-12-24T20:55:04Z",
-    "porto-ribeira": "2026-12-24T12:57:17Z",
     "kathmandu": "2026-12-24T16:59:52Z",
-    "maasai-mara-cameras": "2026-12-24T20:55:04Z",
     "vesuvius": "2026-12-24T16:59:52Z",
-    "buenos-aires-obelisco": "2026-12-24T12:57:17Z",
-    "frankfurt-airport": "2026-12-24T16:59:52Z",
-    "hong-kong-roads": "2026-12-24T16:59:52Z",
+    "monterey-coral-reef": "2026-12-24T20:55:04Z",
     "heathrow": "2026-12-24T12:57:17Z",
+    "porto-ribeira": "2026-12-24T12:57:17Z",
+    "buenos-aires-obelisco": "2026-12-24T12:57:17Z",
     "reykjavik-perlan": "2026-12-24T12:57:17Z",
-    "venice-live": "2026-12-24T12:57:17Z"
+    "maasai-mara-cameras": "2026-12-24T20:55:04Z",
+    "frankfurt-airport": "2026-12-24T16:59:52Z",
+    "venice-live": "2026-12-24T12:57:17Z",
+    "hong-kong-roads": "2026-12-24T16:59:52Z"
   },
   "okRuns": {
     "frankfurt-airport": 0
