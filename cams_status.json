@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-26T13:02:12Z",
-  "version": 1570382,
+  "checkedAt": "2026-12-26T16:50:22Z",
+  "version": 1570610,
   "mode": "api",
   "total": 155,
   "shown": 147,
   "ok": 145,
-  "replaced": 2,
-  "checking": 0,
+  "replaced": 1,
+  "checking": 1,
   "unverified": 0,
   "offline": 8,
   "standIns": 0,
@@ -15,16 +15,15 @@
   "searches": 15,
   "alerts": [],
   "changes": [
-    "OFFLINE   Venice: LJB2nAg80PA  (not live now), miss 18",
-    "OFFLINE   Ribeira: AG2z89mU8Ls  (not live now), miss 10",
-    "OFFLINE   Heathrow Airport: OPTz2f3vCgo  (not live now), miss 6",
-    "OFFLINE   Kathmandu: 4MusgDP8L1Q  (not live now), miss 13",
-    "OFFLINE   Reykjavik from Perlan: WuBmLBuvKYA  (not live now), miss 21",
-    "OFFLINE   Hong Kong Roads and Tunnels: sy2_IFDwtFw  (not live now), miss 13",
-    "OFFLINE   Vesuvius: RbI8JwrBZQA  (removed), miss 16",
-    "REPLACED  Lisbon Airport: VArlOC-hFAQ -> kvl8rhzpy7c  ('🔴 LIVE 24/7 Lisbon Airport Live Cam 26.12.2026 • Plane Spotting • Direto Aeroporto Lisboa Ao Vivo', AVIAÇÃO TV)",
-    "OFFLINE   Coral Reef, Monterey Bay Aquarium: 1VBPxAkaNDU  (not live now), miss 13",
-    "REPLACED  Golden Temple (Harmandir Sahib): Kl4GFKbSEkU -> vAcv2vCheBU  ('Official SGPC LIVE | Gurbani Kirtan | Sachkhand Sri Harmandir Sahib, Sri Amritsar | 26.12.2026', SGPC, Sri Amritsar)",
-    "STAND-IN  Frankfurt Live Cam removed"
+    "OFFLINE   Venice: LJB2nAg80PA  (not live now), miss 19",
+    "OFFLINE   Ribeira: AG2z89mU8Ls  (not live now), miss 11",
+    "OFFLINE   Heathrow Airport: OPTz2f3vCgo  (not live now), miss 7",
+    "OFFLINE   Kathmandu: 4MusgDP8L1Q  (not live now), miss 14",
+    "OFFLINE   Reykjavik from Perlan: WuBmLBuvKYA  (not live now), miss 22",
+    "OFFLINE   Hong Kong Roads and Tunnels: sy2_IFDwtFw  (not live now), miss 14",
+    "OFFLINE   Vesuvius: RbI8JwrBZQA  (removed), miss 17",
+    "REPLACED  Guarulhos Airport: xMjbO-fFJn8 -> ajU4yWMpy9s  ('SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport', SBGR LIVE)",
+    "OFFLINE   Coral Reef, Monterey Bay Aquarium: 1VBPxAkaNDU  (not live now), miss 14",
+    "CHECKING  Golden Temple (Harmandir Sahib): vAcv2vCheBU  (not live now)"
   ]
 }
