@@ -1,23 +1,25 @@
 {
   "day": "day 2026-12-27",
-  "searches": 60,
+  "searches": 75,
   "suspiciousRuns": 0,
   "placeSearched": {
-    "buenos-aires-obelisco": "2026-12-24T12:57:17Z",
-    "golden-temple": "2026-12-27T08:56:33Z",
+    "heathrow": "2026-12-27T20:49:50Z",
     "vesuvius": "2026-12-27T16:50:41Z",
-    "times-square": "2026-12-27T01:18:39Z",
     "porto-ribeira": "2026-12-27T13:05:21Z",
     "reykjavik-perlan": "2026-12-27T13:05:21Z",
-    "kathmandu": "2026-12-27T16:50:41Z",
-    "osaka-dotonbori": "2026-12-27T05:02:02Z",
+    "frankfurt-airport": "2026-12-25T20:52:02Z",
+    "golden-temple": "2026-12-27T08:56:33Z",
     "hong-kong-roads": "2026-12-27T16:50:41Z",
-    "venice-live": "2026-12-27T13:05:21Z",
-    "maasai-mara-cameras": "2026-12-26T04:58:19Z",
-    "heathrow": "2026-12-27T20:49:50Z",
-    "monterey-coral-reef": "2026-12-27T01:18:39Z",
+    "santa-monica": "2026-12-28T01:27:45Z",
     "varanasi-kashi": "2026-12-27T20:49:50Z",
-    "frankfurt-airport": "2026-12-25T20:52:02Z"
+    "monterey-coral-reef": "2026-12-28T01:27:45Z",
+    "aurora-reykjavik": "2026-12-28T01:27:45Z",
+    "venice-live": "2026-12-27T13:05:21Z",
+    "kathmandu": "2026-12-27T16:50:41Z",
+    "times-square": "2026-12-27T01:18:39Z",
+    "buenos-aires-obelisco": "2026-12-24T12:57:17Z",
+    "maasai-mara-cameras": "2026-12-26T04:58:19Z",
+    "osaka-dotonbori": "2026-12-27T05:02:02Z"
   },
   "okRuns": {}
 }
