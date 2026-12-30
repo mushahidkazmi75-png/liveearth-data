@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-30T13:13:57Z",
-  "version": 1576153,
+  "checkedAt": "2026-12-30T16:59:02Z",
+  "version": 1576379,
   "mode": "api",
   "total": 156,
   "shown": 149,
-  "ok": 146,
-  "replaced": 3,
-  "checking": 0,
+  "ok": 147,
+  "replaced": 1,
+  "checking": 1,
   "unverified": 0,
   "offline": 7,
   "standIns": 1,
@@ -15,15 +15,14 @@
   "searches": 15,
   "alerts": [],
   "changes": [
-    "OFFLINE   Venice: LJB2nAg80PA  (not live now), miss 42",
-    "REPLACED  Heathrow Airport: g-6mA1QXcoo -> Cp5oAFDjHgs  ('LIVE: London Heathrow Airport - The Midweek Show [December 30th)', BIG JET TV)",
-    "REPLACED  Kathmandu: wpFupukKZh8 -> E7Q0q5x7OyE  ('KATHMANDU LIVE CAM 🇳🇵 | NEPAL'S CAPITAL CITY LIVE | WEBCAM NEPAL', \tWEBCAM NEPAL – PLACES)",
-    "OFFLINE   Odaiba and Rainbow Bridge: hlbh4P0Mz8M  (not live now), miss 13",
-    "OFFLINE   Reykjavik from Perlan: WuBmLBuvKYA  (not live now), miss 45",
-    "OFFLINE   Hong Kong Roads and Tunnels: sy2_IFDwtFw  (not live now), miss 37",
-    "OFFLINE   Vesuvius: RbI8JwrBZQA  (removed), miss 40",
-    "REPLACED  Old Faithful: Yoa8SX0BHuA -> 2lkgAVN6Xp8  ('🔴 LIVE:Yellowstone Winter Snow & Wild Bison Watch 🦬❄️ | Old Faithful Geyser Cam 24/7', America Wild Live\n\n)",
-    "OFFLINE   Coral Reef, Monterey Bay Aquarium: 1VBPxAkaNDU  (not live now), miss 37",
-    "OFFLINE   Golden Temple (Harmandir Sahib): 6huSvdIyI_U  (not live now), miss 3"
+    "OFFLINE   Venice: LJB2nAg80PA  (not live now), miss 43",
+    "CHECKING  Heathrow Airport: Cp5oAFDjHgs  (not live now)",
+    "OFFLINE   Odaiba and Rainbow Bridge: hlbh4P0Mz8M  (not live now), miss 14",
+    "OFFLINE   Reykjavik from Perlan: WuBmLBuvKYA  (not live now), miss 46",
+    "OFFLINE   Hong Kong Roads and Tunnels: sy2_IFDwtFw  (not live now), miss 38",
+    "OFFLINE   Vesuvius: RbI8JwrBZQA  (removed), miss 41",
+    "REPLACED  Guarulhos Airport: s-fehieMU5s -> NCVWW22H8qo  ('SBGR LIVE 4K - Aeroporto Internacional de Guarulhos AO VIVO - GRU Airport', SBGR LIVE)",
+    "OFFLINE   Coral Reef, Monterey Bay Aquarium: 1VBPxAkaNDU  (not live now), miss 38",
+    "OFFLINE   Golden Temple (Harmandir Sahib): 6huSvdIyI_U  (not live now), miss 4"
   ]
 }
